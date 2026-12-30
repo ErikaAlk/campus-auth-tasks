@@ -2,6 +2,8 @@
 
 Campus-Auth 的校园网登录任务共享仓库。
 
+[个人分支更新记录](CHANGELOG.md)
+
 ## 索引文件
 
 浏览器、HTTP 登录、脚本任务共用 `index.json`，每个条目必须显式填写 `"type": "browser" | "http" | "script"`。应用在三个子页按类型筛选。
